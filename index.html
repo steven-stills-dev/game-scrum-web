@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>:root{--bg:#E1E5E2;--ink:#0D2433;--mute:#46596A;--dark:#0D2433;--light:#F1F8FA;--on:#0D2433;--glass:#F2FBFE;--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325;--home-1:#EE5A5F;--home-2:#D3222F;--home-3:#A10F20;--away-1:#3C5F9C;--away-2:#1B3870;--away-3:#0E224B;--pitch:#BDD7E0;--soft:#62AFCB}
+[data-theme="garden"]{--bg:#FCE4DC;--ink:#46183A;--mute:#744560;--dark:#2E0517;--light:#FFF4F1;--on:#2B0414;--glass:#FFFFFF;--or-1:#FA58A2;--or-2:#F2188B;--or-3:#CB0068;--home-1:#EF5558;--home-2:#D11F2A;--home-3:#9E0D1C;--away-1:#40549B;--away-2:#22346F;--away-3:#131F4A;--pitch:#A9E3D6;--soft:#6CC8B4}
+[data-theme="desert"]{--bg:#FFCB78;--ink:#4A1A2C;--mute:#6E3B3A;--dark:#4A1A2C;--light:#FFF6E9;--on:#3B0F1F;--glass:#FFFDF6;--or-1:#FD9156;--or-2:#FC5B2D;--or-3:#E2381C;--home-1:#E8525A;--home-2:#C91C30;--home-3:#960C20;--away-1:#3D5899;--away-2:#1D3570;--away-3:#10204B;--pitch:#9CE2D2;--soft:#7ED3C0}
+[data-theme="abbey"]{--bg:#A3EEBB;--ink:#4A0F22;--mute:#6A3A3C;--dark:#3D0A1B;--light:#FFFBE3;--on:#FFFDF0;--glass:#FFFDF0;--or-1:#DC1F4E;--or-2:#CD0247;--or-3:#9F0034;--home-1:#E8493F;--home-2:#C81D22;--home-3:#960D15;--away-1:#3E5096;--away-2:#1F2F6B;--away-3:#111B45;--pitch:#F6DF6C;--soft:#F2D050}
+[data-theme="tower"]{--bg:#005044;--ink:#F6F0C4;--mute:#B4D3BC;--dark:#300F35;--light:#FBF4D6;--on:#300F35;--glass:#F6F0D2;--or-1:#FD9156;--or-2:#FC5B2D;--or-3:#E2381C;--home-1:#E44A50;--home-2:#BC1525;--home-3:#8A0918;--away-1:#3E4F96;--away-2:#1F2C6A;--away-3:#111A46;--pitch:#62D2BC;--soft:#A28ACD}</style>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>SCRUM · Steven Stills</title>
+    <meta name="description" content="A double-ended rugby tower defence. Build a defence in your half while your runners go for the other try line. Play it in your browser by touch, mouse or keyboard." />
+    <link rel="canonical" href="https://scrum.stevenstills.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Steven Stills" />
+    <meta property="og:title" content="SCRUM · Steven Stills" />
+    <meta property="og:description" content="A double-ended rugby tower defence. Build a defence in your half while your runners go for the other try line." />
+    <meta property="og:url" content="https://scrum.stevenstills.com/" />
+    <meta property="og:image" content="https://scrum.stevenstills.com/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A SCRUM match: red and navy square players on one pitch, with a dashed line showing each team's way to the try line." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      // the colours in the link, or the ones chosen last time, before the first paint
+      try { document.documentElement.dataset.theme = location.hash.split("+")[1] ?? JSON.parse(localStorage.getItem("scrum")).theme; } catch { /* the first theme */ }
+    </script>
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/assets/index-Bels9FbJ.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-CVQe8bJa.css">
+    <meta name="theme-color" content="#E1E5E2">
+  </head>
+  <body>
+    <a class="skip" href="#matches">Skip to the matches</a>
+    <header class="nav">
+      <div class="nav-in">
+        <a href="https://stevenstills.com/" class="nav-name">Steven Stills</a>
+        <nav class="nav-well" aria-label="Pages">
+          <a href="https://stevenstills.com/">Home</a>
+          <a href="https://stevenstills.com/articles">Articles</a>
+          <a href="https://stevenstills.com/games" aria-current="page">Games</a>
+          <a href="https://stevenstills.com/about">About</a>
+        </nav>
+        <div class="nav-out">
+          <a class="ic" href="mailto:stevenprusinskistills@proton.me" aria-label="Email Steven"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
+          <a class="ic" href="https://www.linkedin.com/in/steven-stills" target="_blank" rel="noopener" aria-label="Steven on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="panel hero">
+        <h1 class="h1">SCRUM</h1>
+        <p class="lede">Rugby as a tower defence, played from both ends. Build in your half while your runners go for their try line.</p>
+        <div class="acts" id="acts"></div>
+        <div id="colours"></div>
+      </section>
+      <div class="panel demo" id="demo" inert></div>
+      <section class="panel" id="matches" aria-labelledby="matches-h" tabindex="-1">
+        <h2 class="h2" id="matches-h">Choose a match</h2>
+        <ul class="cards" id="cards"></ul>
+      </section>
+      <section class="panel" aria-labelledby="how-h">
+        <h2 class="h2" id="how-h">How to play</h2>
+        <ul class="how" id="how"></ul>
+      </section>
+      <section class="panel" aria-labelledby="who-h">
+        <h2 class="h2" id="who-h">Who does what</h2>
+        <div class="who" id="who"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="foot-in">
+        <span>© 2026 Steven Stills</span>
+        <nav aria-label="More">
+          <button type="button" id="options">Options</button>
+          <a href="https://stevenstills.com/double-ended-tower-defence">How it was built</a>
+        </nav>
+      </div>
+    </footer>
+
+    <noscript><p style="padding: 24px">SCRUM needs JavaScript to run.</p></noscript>
+    <dialog id="menu" aria-labelledby="menu-h"></dialog>
+  </body>
+</html>
